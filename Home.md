@@ -1,0 +1,1 @@
+The aim of this repository is to test computational complexity theories by using the racket programming language. Starting from the simple construction and testing of deterministic finite automata onwards towards N = NP, we try to create a programme from these concepts.
